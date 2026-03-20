@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Architect: The Pro JSON Visualizer
 
-## Getting Started
+> Visualize, edit, and architect your JSON data with unparalleled precision and elegance.
 
-First, run the development server:
+Architect is a professional-grade JSON Visualizer and Editor built for developers who demand the best. Experience seamless two-way synchronization between a powerful code editor and an interactive graph canvas, powered by cutting-edge web technologies.
+
+## ✨ Key Features
+
+### 🔄 Two-Way Real-time Sync
+
+Monaco Editor and React Flow canvas are perfectly bound. Edit in code, see instant graph updates; modify nodes in the graph, watch the code transform in real-time.
+
+### 🌌 Infinite Canvas with Dagre Auto-Layout
+
+Handle massive JSON datasets effortlessly with automatic hierarchical tree positioning. No more cramped views – expand your data universe.
+
+### 🔍 Command+K Search Palette
+
+Global search to instantly navigate to any key, value, or object. Fly through your data with lightning speed.
+
+### 📋 Deep Inspector Side-Panel
+
+A dedicated space to comfortably read and edit long string values. No more squinting at truncated text in tiny nodes.
+
+### ⚡ Code Generation
+
+Instant TypeScript interface generation from your JSON structure. Turn data into type-safe code with a single click.
+
+### 🧭 Smart Navigation
+
+Clickable references to "fly" the camera to child nodes. Navigate complex data structures like a pro.
+
+### 📦 Recursive Node Collapsing
+
+Fold away entire data branches to manage visual noise. Focus on what matters, hide the rest.
+
+### 🎨 Pro Workspace UX
+
+- Resizable sidebar for optimal layout
+- Drag-and-Drop file uploads
+- High-resolution PNG export for documentation and sharing
+
+## 🛠 Tech Stack
+
+- **Framework**: Next.js 16
+- **Graph Visualization**: React Flow
+- **Code Editor**: Monaco Editor
+- **Icons**: Lucide Icons
+- **Layout Algorithm**: Dagre
+- **Image Export**: html-to-image
+- **Styling**: Tailwind CSS
+
+## 🚀 Installation
+
+1. Clone the repository:
+
+```bash
+git clone <repository-url>
+cd json-visualizer
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📖 Usage Guide
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 🔍 Using the Search Palette
 
-## Learn More
+- Press `Cmd+K` (Mac) or `Ctrl+K` (Windows/Linux)
+- Type any key, value, or object name
+- Instantly fly to the matching element in the graph
 
-To learn more about Next.js, take a look at the following resources:
+### 📐 Auto-Layout
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- The graph automatically positions nodes hierarchically using Dagre
+- For massive datasets, nodes are arranged in a clean, readable tree structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### ⚡ Code Generation
 
-## Deploy on Vercel
+- Click the "Generate Types" button
+- Get instant TypeScript interfaces based on your JSON structure
+- Copy and use in your projects for type safety
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 📁 File Management
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Drag and drop JSON files onto the canvas
+- Or use the file toolbar to browse and select files
+
+### 🖼 Export
+
+- Use the export button to save high-res PNG images of your visualizations
+- Perfect for documentation, presentations, or sharing insights
+
+## 📸 Visuals
+
+_Add screenshots and GIFs here to showcase the features_
+
+- Main interface with two-way sync
+- Search palette in action
+- Deep inspector panel
+- Code generation demo
+- Large dataset visualization
+
+## 🤝 Contributing
+
+We welcome contributions! Please feel free to submit a Pull Request.
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+Built with ❤️ for developers who architect the future.
